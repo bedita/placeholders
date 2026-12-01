@@ -6,8 +6,8 @@
     "require": {
         "php": ">= 8.3",
         "cakephp/cakephp": "^5.0",
-        "bedita/core": "^6.19",
-        "bedita/api": "^6.19"
+        "bedita/core": "^6.0",
+        "bedita/api": "^6.0"
     },
     "require-dev": {
         "cakephp/cakephp-codesniffer": "^5.0",
