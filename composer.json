@@ -6,8 +6,8 @@
     "require": {
         "php": ">= 8.3",
         "cakephp/cakephp": "^5.0",
-        "bedita/core": "^6.0",
-        "bedita/api": "^6.0"
+        "bedita/core": "^6.19",
+        "bedita/api": "^6.19"
     },
     "require-dev": {
         "cakephp/cakephp-codesniffer": "^5.0",
@@ -17,7 +17,7 @@
         "phpstan/phpstan": "^2.2",
         "phpstan/phpstan-deprecation-rules": "^2.0",
         "phpunit/phpunit": "^11.1",
-        "vimeo/psalm": "^6.8"
+        "vimeo/psalm": "^7"
     },
     "autoload": {
         "psr-4": {
